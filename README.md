@@ -9,8 +9,8 @@ Sign in with Google, set your favorite song, and get AI-generated facts about it
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
-cd <repo-name>
+git clone https://github.com/akhilkashyapp/SongFact.git
+cd SongFact
 npm install
 ```
 
